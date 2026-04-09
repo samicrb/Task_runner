@@ -1,0 +1,12 @@
+from DRCF import *
+
+# Task_Example - Demonstration task
+# This is a simple example DRL program.
+# Replace this file with your actual robot task.
+
+tp_log("Task_Example started")
+
+# Example: wait 2 seconds
+wait(2.0)
+
+tp_log("Task_Example completed")

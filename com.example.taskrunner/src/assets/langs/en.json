@@ -1,0 +1,19 @@
+{
+  "com.example.taskrunner": {
+    "title": "Task Runner",
+    "selectTask": "Select a task",
+    "noTaskSelected": "No task selected",
+    "play": "Play",
+    "pause": "Pause",
+    "resume": "Resume",
+    "stop": "Stop",
+    "stateIdle": "Idle",
+    "stateRunning": "Running",
+    "statePaused": "Paused",
+    "stateStopped": "Stopped",
+    "stateError": "Error",
+    "logs": "Logs",
+    "noLogs": "No logs yet",
+    "clearLogs": "Clear"
+  }
+}

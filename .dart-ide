@@ -1,0 +1,20 @@
+{
+    "key": "Task_runner_1.0.0_5_1775736374615",
+    "projectType": "Blank",
+    "projectGroup": null,
+    "templateInfo": {
+        "type": "Blank",
+        "title": "Blank",
+        "category": null,
+        "group": null,
+        "dartPackageInfo": {
+            "title": "",
+            "group": "",
+            "type": "",
+            "category": ""
+        }
+    },
+    "packageName": "com.example.taskrunner",
+    "ideMode": "basic",
+    "UserCommand": false
+}

@@ -1,0 +1,19 @@
+{
+  "com.example.taskrunner": {
+    "title": "Lanceur de tâches",
+    "selectTask": "Sélectionner une tâche",
+    "noTaskSelected": "Aucune tâche sélectionnée",
+    "play": "Lancer",
+    "pause": "Pause",
+    "resume": "Reprendre",
+    "stop": "Arrêter",
+    "stateIdle": "En attente",
+    "stateRunning": "En cours",
+    "statePaused": "En pause",
+    "stateStopped": "Arrêté",
+    "stateError": "Erreur",
+    "logs": "Journaux",
+    "noLogs": "Aucun journal",
+    "clearLogs": "Effacer"
+  }
+}

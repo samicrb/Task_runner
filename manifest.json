@@ -1,0 +1,9 @@
+{
+    "name": "Task_runner",
+    "packageName": "com.example.taskrunner",
+    "version": "1.0.0",
+    "sdkVersion": "5",
+    "icon": "assets/images/icon.png",
+    "drscModulePackageFile": "drsc_com.example.taskrunner.dm",
+    "drcfModulePackageFile": ""
+}
